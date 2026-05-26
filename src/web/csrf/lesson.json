@@ -1,0 +1,7 @@
+{
+  "cwe": 352,
+  "title": "Cross-Site Request Forgery (CSRF)",
+  "type": "web",
+  "difficulty": "intermediate",
+  "description": "Forcing authenticated users to submit unintended requests"
+}

@@ -1,0 +1,1 @@
+{"cwe":306,"title":"Missing Authentication for Critical Function","type":"web","difficulty":"beginner","description":"Critical functionality is accessible without any authentication"}

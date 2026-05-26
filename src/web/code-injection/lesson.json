@@ -1,0 +1,7 @@
+{
+  "cwe": 94,
+  "title": "Code Injection",
+  "type": "web",
+  "difficulty": "advanced",
+  "description": "Improper Control of Generation of Code"
+}

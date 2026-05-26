@@ -1,0 +1,1 @@
+{"cwe":863,"title":"Incorrect Authorization","type":"web","difficulty":"intermediate","description":"Authorization check is present but incorrectly implemented"}

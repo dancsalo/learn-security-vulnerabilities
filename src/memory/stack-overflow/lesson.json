@@ -1,0 +1,7 @@
+{
+  "cwe": 121,
+  "title": "Stack-based Buffer Overflow",
+  "type": "memory",
+  "difficulty": "intermediate",
+  "description": "Memory safety vulnerability in C/C++ programs"
+}

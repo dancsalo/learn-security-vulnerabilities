@@ -1,0 +1,1 @@
+{"cwe":639,"title":"Authorization Bypass Through User-Controlled Key (IDOR)","type":"web","difficulty":"beginner","description":"The application uses user-supplied keys to access resources without verifying ownership"}

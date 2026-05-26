@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Compiled binaries (pre-compiled in Docker)
+*.o
+src/memory/*/vulnerable
+
+# Runtime artifacts
+src/web/file-upload/uploads/
+src/web/path-traversal/docs/
+src/web/path-traversal/secret-config.json
+
+# Downloaded CWE reference pages (not needed in repo)
+cwe_top25_2025/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+.docker/
+
+# Misc
+*.log
+tmp/

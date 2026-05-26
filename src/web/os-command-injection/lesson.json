@@ -1,0 +1,7 @@
+{
+  "cwe": 78,
+  "title": "OS Command Injection",
+  "type": "web",
+  "difficulty": "intermediate",
+  "description": "Improper Neutralization of Special Elements used in an OS Command"
+}

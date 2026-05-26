@@ -1,0 +1,7 @@
+{
+  "cwe": 787,
+  "title": "Out-of-bounds Write",
+  "type": "memory",
+  "difficulty": "intermediate",
+  "description": "Memory safety vulnerability in C/C++ programs"
+}

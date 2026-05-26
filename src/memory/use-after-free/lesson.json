@@ -1,0 +1,7 @@
+{
+  "cwe": 416,
+  "title": "Use After Free",
+  "type": "memory",
+  "difficulty": "advanced",
+  "description": "Memory safety vulnerability in C/C++ programs"
+}

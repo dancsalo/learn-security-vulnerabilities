@@ -1,0 +1,1 @@
+{"cwe":862,"title":"Missing Authorization","type":"web","difficulty":"beginner","description":"The application does not perform authorization checks for critical functions"}

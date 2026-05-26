@@ -1,0 +1,7 @@
+{
+  "cwe": 79,
+  "title": "Cross-Site Scripting (XSS)",
+  "type": "web",
+  "difficulty": "beginner",
+  "description": "Improper Neutralization of Input During Web Page Generation"
+}

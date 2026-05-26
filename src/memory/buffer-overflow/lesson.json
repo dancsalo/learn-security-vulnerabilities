@@ -1,0 +1,7 @@
+{
+  "cwe": 120,
+  "title": "Buffer Copy without Checking Size of Input",
+  "type": "memory",
+  "difficulty": "beginner",
+  "description": "Memory safety vulnerability in C/C++ programs"
+}

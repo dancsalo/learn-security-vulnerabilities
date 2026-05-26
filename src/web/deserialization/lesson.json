@@ -1,0 +1,7 @@
+{
+  "cwe": 502,
+  "title": "Deserialization of Untrusted Data",
+  "type": "web",
+  "difficulty": "advanced",
+  "description": "Deserializing untrusted data can lead to remote code execution"
+}

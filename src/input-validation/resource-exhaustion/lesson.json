@@ -1,0 +1,1 @@
+{"cwe":770,"title":"Allocation of Resources Without Limits or Throttling","type":"web","difficulty":"intermediate","description":"The application allocates resources without imposing limits"}

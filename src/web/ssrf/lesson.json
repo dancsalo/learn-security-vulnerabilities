@@ -1,0 +1,7 @@
+{
+  "cwe": 918,
+  "title": "Server-Side Request Forgery (SSRF)",
+  "type": "web",
+  "difficulty": "intermediate",
+  "description": "The server can be tricked into making requests to unintended locations"
+}

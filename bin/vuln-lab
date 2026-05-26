@@ -1,0 +1,11 @@
+#!/usr/bin/env node
+
+'use strict';
+
+const path = require('path');
+const { main } = require(path.join(__dirname, '..', 'cli', 'index.js'));
+
+main().catch((err) => {
+  console.error('Fatal error:', err.message);
+  process.exit(1);
+});

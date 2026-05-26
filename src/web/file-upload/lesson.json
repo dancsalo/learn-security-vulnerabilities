@@ -1,0 +1,7 @@
+{
+  "cwe": 434,
+  "title": "Unrestricted Upload of File with Dangerous Type",
+  "type": "web",
+  "difficulty": "intermediate",
+  "description": "The application allows uploading files without restricting dangerous types"
+}

@@ -1,0 +1,7 @@
+{
+  "cwe": 476,
+  "title": "NULL Pointer Dereference",
+  "type": "memory",
+  "difficulty": "beginner",
+  "description": "Memory safety vulnerability in C/C++ programs"
+}

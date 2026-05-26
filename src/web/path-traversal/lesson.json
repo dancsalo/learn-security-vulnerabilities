@@ -1,0 +1,7 @@
+{
+  "cwe": 22,
+  "title": "Path Traversal",
+  "type": "web",
+  "difficulty": "beginner",
+  "description": "Improper Limitation of a Pathname to a Restricted Directory"
+}

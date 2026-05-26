@@ -1,0 +1,7 @@
+{
+  "cwe": 89,
+  "title": "SQL Injection",
+  "type": "web",
+  "difficulty": "beginner",
+  "description": "Improper Neutralization of Special Elements used in an SQL Command"
+}

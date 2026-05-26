@@ -1,0 +1,7 @@
+{
+  "cwe": 125,
+  "title": "Out-of-bounds Read",
+  "type": "memory",
+  "difficulty": "intermediate",
+  "description": "Memory safety vulnerability in C/C++ programs"
+}

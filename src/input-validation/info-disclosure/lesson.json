@@ -1,0 +1,1 @@
+{"cwe":200,"title":"Exposure of Sensitive Information to an Unauthorized Actor","type":"web","difficulty":"beginner","description":"The application exposes sensitive information to unauthorized users"}

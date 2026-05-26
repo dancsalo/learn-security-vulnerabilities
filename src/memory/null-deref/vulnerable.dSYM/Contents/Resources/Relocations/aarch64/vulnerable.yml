@@ -1,0 +1,9 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/dsalo/Repos/security-vulnerability-management/src/memory/null-deref/vulnerable'
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _find_person, symObjAddr: 0x0, symBinAddr: 0x100003CF4, symSize: 0x7C }
+  - { offset: 0x41, size: 0x8, addend: 0x0, symName: _find_person, symObjAddr: 0x0, symBinAddr: 0x100003CF4, symSize: 0x7C }
+  - { offset: 0x85, size: 0x8, addend: 0x0, symName: _print_greeting, symObjAddr: 0x7C, symBinAddr: 0x100003D70, symSize: 0x48 }
+  - { offset: 0xA9, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0xC4, symBinAddr: 0x100003DB8, symSize: 0xA8 }
+...

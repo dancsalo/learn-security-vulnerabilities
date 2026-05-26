@@ -1,0 +1,1 @@
+{"cwe":284,"title":"Improper Access Control","type":"web","difficulty":"intermediate","description":"The application does not properly restrict access to resources"}
