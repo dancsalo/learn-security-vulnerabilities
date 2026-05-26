@@ -8,17 +8,19 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Disable ASLR inside container (makes memory demos deterministic)
-# Note: requires --privileged or appropriate seccomp profile
 RUN echo 0 > /proc/sys/kernel/randomize_va_space 2>/dev/null || true
 
 WORKDIR /app
 
-# Install Node dependencies first (for layer caching)
+# Install ALL dependencies (including devDependencies for TypeScript build)
 COPY package.json package-lock.json ./
-RUN npm ci --production
+RUN npm ci
 
 # Copy source
 COPY . .
+
+# Build TypeScript
+RUN npx tsc
 
 # Pre-compile all C programs (with protections disabled for demos)
 RUN for f in src/memory/*/vulnerable.c; do \

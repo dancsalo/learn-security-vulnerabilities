@@ -3,9 +3,20 @@
 'use strict';
 
 const path = require('path');
-const { main } = require(path.join(__dirname, '..', 'cli', 'index.js'));
 
-main().catch((err) => {
-  console.error('Fatal error:', err.message);
-  process.exit(1);
-});
+// Try compiled JS first (production/Docker), fall back to ts-node (dev)
+try {
+  const { main } = require(path.join(__dirname, '..', 'dist', 'cli', 'index.js'));
+  main().catch((err) => {
+    console.error('Fatal error:', err.message);
+    process.exit(1);
+  });
+} catch (e) {
+  // Fallback: use ts-node for development
+  require('ts-node').register({ transpileOnly: true });
+  const { main } = require(path.join(__dirname, '..', 'cli', 'index.ts'));
+  main().catch((err) => {
+    console.error('Fatal error:', err.message);
+    process.exit(1);
+  });
+}
